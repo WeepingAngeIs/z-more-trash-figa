@@ -1,0 +1,23 @@
+{
+  "visible_elements": 202,
+  "hidden_elements": 34,
+  "mesh_faces": 633,
+  "cube_faces": 840,
+  "model": "avatar/Anya_Sugarcloud/models/model.bbmodel",
+  "source_sha256": "7dd92636d29c03cca30d67606f8fd66bbf60b43f6eaa16a178b3dd96ace9f0e4",
+  "show_groups": [],
+  "hide_groups": [],
+  "source_note": "Offline render of Blockbench geometry; not a native Figura screenshot.",
+  "bounds": [
+    [
+      -11.281755447387695,
+      -8.03791332244873,
+      0.0
+    ],
+    [
+      11.281755447387695,
+      7.91630220413208,
+      30.98799705505371
+    ]
+  ]
+}

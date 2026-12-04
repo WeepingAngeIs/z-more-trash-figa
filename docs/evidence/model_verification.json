@@ -1,0 +1,210 @@
+{
+  "status": "pass",
+  "scope": "Static geometry, texture, graph and animation semantics; no native Minecraft runtime claim",
+  "verified_utc": "2026-12-04T21:57:00.718011+00:00",
+  "models": {
+    "model.bbmodel": {
+      "sha256": "7dd92636d29c03cca30d67606f8fd66bbf60b43f6eaa16a178b3dd96ace9f0e4",
+      "elements": 237,
+      "groups": 76,
+      "faces": 1703,
+      "animations": 26,
+      "texture_checks": [
+        {
+          "name": "texture2.png",
+          "bytes_identical": true,
+          "png_dimensions": [
+            128,
+            128
+          ]
+        },
+        {
+          "name": "eyes.png",
+          "bytes_identical": true,
+          "png_dimensions": [
+            32,
+            32
+          ]
+        },
+        {
+          "name": "flake.png",
+          "bytes_identical": true,
+          "png_dimensions": [
+            16,
+            16
+          ]
+        },
+        {
+          "name": "em_e.png",
+          "bytes_identical": true,
+          "png_dimensions": [
+            64,
+            64
+          ]
+        },
+        {
+          "name": "flake_e.png",
+          "bytes_identical": true,
+          "png_dimensions": [
+            16,
+            16
+          ]
+        },
+        {
+          "name": "hw_feathers.png",
+          "bytes_identical": true,
+          "png_dimensions": [
+            32,
+            32
+          ]
+        },
+        {
+          "name": "hw_bones.png",
+          "bytes_identical": true,
+          "png_dimensions": [
+            16,
+            16
+          ]
+        },
+        {
+          "name": "sugarcloud_palette.png",
+          "bytes_identical": true,
+          "png_dimensions": [
+            64,
+            64
+          ]
+        }
+      ]
+    },
+    "things.bbmodel": {
+      "sha256": "7bf624f147a978359105ad1cf34f2000e814e2bfd0a27df2ed0be174f7818ff2",
+      "elements": 321,
+      "groups": 122,
+      "faces": 2456,
+      "animations": 0,
+      "texture_checks": [
+        {
+          "name": "texture2.png",
+          "bytes_identical": true,
+          "png_dimensions": [
+            128,
+            128
+          ]
+        },
+        {
+          "name": "eyes.png",
+          "bytes_identical": true,
+          "png_dimensions": [
+            32,
+            32
+          ]
+        },
+        {
+          "name": "flake.png",
+          "bytes_identical": true,
+          "png_dimensions": [
+            16,
+            16
+          ]
+        },
+        {
+          "name": "em_e.png",
+          "bytes_identical": true,
+          "png_dimensions": [
+            64,
+            64
+          ]
+        },
+        {
+          "name": "flake_e.png",
+          "bytes_identical": true,
+          "png_dimensions": [
+            16,
+            16
+          ]
+        },
+        {
+          "name": "hw_feathers.png",
+          "bytes_identical": true,
+          "png_dimensions": [
+            32,
+            32
+          ]
+        },
+        {
+          "name": "hw_bones.png",
+          "bytes_identical": true,
+          "png_dimensions": [
+            16,
+            16
+          ]
+        },
+        {
+          "name": "sugarcloud_palette.png",
+          "bytes_identical": true,
+          "png_dimensions": [
+            64,
+            64
+          ]
+        }
+      ]
+    }
+  },
+  "sources": [
+    "https://github.com/FiguraMC/Figura/blob/1.20/common/src/main/java/org/figuramc/figura/parsers/BlockbenchCommonTypes.java",
+    "https://github.com/FiguraMC/Figura/blob/0.1.5/common/src/main/java/org/figuramc/figura/parsers/AvatarMetadataParser.java",
+    "https://github.com/FiguraMC/Figura/blob/0.1.5/common/src/main/java/org/figuramc/figura/utils/PathUtils.java"
+  ],
+  "autoScripts": {
+    "field_valid": true,
+    "entries": [
+      "scripts/avatar"
+    ],
+    "files_present": true
+  },
+  "animation_semantic_parity": {
+    "animations": 26,
+    "data_points": 208,
+    "numeric_components": 744,
+    "bezier_value_components": 120,
+    "source_sha256": "c3594e57b4ebfef15db4e45e56783d8d5dcf15df04b9faa74fb8d68e4b9846df",
+    "precision": "exact IEEE754 float32, matching Figura serialized animation data",
+    "timing_and_control_fields_unchanged": true
+  },
+  "authored_front_meshes": {
+    "meshes": 41,
+    "faces": 501,
+    "all_face_negative_z": true,
+    "problems": []
+  },
+  "crown_hairline": {
+    "vertices": 11,
+    "triangles": 9,
+    "boundary_edges": 11,
+    "interior_edges": 8,
+    "manifold_disk": true
+  },
+  "portrait_and_skull": {
+    "Portrait": {
+      "elements": 156,
+      "geometry_is_head_shifted_minus_21_y": true,
+      "root_origin": [
+        -4,
+        3,
+        -1
+      ],
+      "original_root_origin_preserved": true
+    },
+    "Skull": {
+      "elements": 156,
+      "geometry_is_head_shifted_minus_21_y": true,
+      "root_origin": [
+        -4,
+        3,
+        -1
+      ],
+      "original_root_origin_preserved": true
+    }
+  },
+  "failures": []
+}

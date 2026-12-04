@@ -1,0 +1,104 @@
+{
+  "archive": "downloads/Anya_Sugarcloud_v1.zip",
+  "archive_bytes": 256919,
+  "archive_sha256": "baff0d80a106bb46519dce75e1b96989f8ac9661e8cfeacc623c644d12959481",
+  "file_count": 19,
+  "archive_crc_and_bytes_verified": true,
+  "files": [
+    {
+      "path": "README.txt",
+      "bytes": 852,
+      "sha256": "46ab277e61cf559b9567b0a3c48056fdef7070e6f7ed62b7b3ecbfcb032a72dc"
+    },
+    {
+      "path": "avatar.json",
+      "bytes": 422,
+      "sha256": "7c0fcadfee62ee3882ca27300926dc6b6f4d170ab3032f3ec819f39373c91dcc"
+    },
+    {
+      "path": "avatar.png",
+      "bytes": 68878,
+      "sha256": "23f839dcc76d28686321ccd12ab2af3398cf7a23403e550db5c70a6bd37eb12c"
+    },
+    {
+      "path": "em_e.png",
+      "bytes": 647,
+      "sha256": "c6659be474b9d006fef72d067c9834d93ef7afc259502c1f35e2bcd422d113f9"
+    },
+    {
+      "path": "eyes.png",
+      "bytes": 414,
+      "sha256": "4b04aece5508ce27fbde47fab567817ff5e79a1b86d791b2ae6581c5d91d3681"
+    },
+    {
+      "path": "flake.png",
+      "bytes": 129,
+      "sha256": "cf47c25f49425acb3d5b871f9fe07bb9564aad403c9ff13c3ff4c61cbf4db168"
+    },
+    {
+      "path": "flake_e.png",
+      "bytes": 129,
+      "sha256": "cf47c25f49425acb3d5b871f9fe07bb9564aad403c9ff13c3ff4c61cbf4db168"
+    },
+    {
+      "path": "hw_bones.png",
+      "bytes": 162,
+      "sha256": "27ef43cde80d1511489a7f2c8ff9b1703316bb72783cd281eae854239b8e395d"
+    },
+    {
+      "path": "hw_feathers.png",
+      "bytes": 371,
+      "sha256": "7f2425db1e7245ba8670b13f4450a24523f04aa8b24f75a5809818ae671e1142"
+    },
+    {
+      "path": "lib/GSAnimBlend.lua",
+      "bytes": 79824,
+      "sha256": "ed06dcfd78b1e5586bc9b572397644dd7b136858c6bc048bcb50b913e174210c"
+    },
+    {
+      "path": "lib/JimmyAnims.lua",
+      "bytes": 45968,
+      "sha256": "7f1b9f422d6f4bcd761ac72f2f636bbd2673a0482531817e541da866d31444ca"
+    },
+    {
+      "path": "lib/SquAPI.lua",
+      "bytes": 45368,
+      "sha256": "b96b0c263ce1bfdb395b25e19e084a65a83e466cb3b7cc412097176f35e7b725"
+    },
+    {
+      "path": "lib/SquAssets.lua",
+      "bytes": 13586,
+      "sha256": "fa087cdf7f035b4f08ae0404c61f24c2c0150c2e5db41c99e6a5e334f9d9f208"
+    },
+    {
+      "path": "lib/swinging_physics.lua",
+      "bytes": 8714,
+      "sha256": "349933f4ad9744cdc6c254f66f212a0830da5808d82a94f5fb4e8ea856d838e7"
+    },
+    {
+      "path": "models/model.bbmodel",
+      "bytes": 314258,
+      "sha256": "7dd92636d29c03cca30d67606f8fd66bbf60b43f6eaa16a178b3dd96ace9f0e4"
+    },
+    {
+      "path": "models/things.bbmodel",
+      "bytes": 373810,
+      "sha256": "7bf624f147a978359105ad1cf34f2000e814e2bfd0a27df2ed0be174f7818ff2"
+    },
+    {
+      "path": "scripts/avatar.lua",
+      "bytes": 7535,
+      "sha256": "f858ab8db194fc31bab3f0a20eaf61fa5115f5f3336446a8fb780c5613a50f76"
+    },
+    {
+      "path": "sugarcloud_palette.png",
+      "bytes": 249,
+      "sha256": "0e18f4ac452080e9768f679ac318fff7f12ba6899a154717138320116c2d63eb"
+    },
+    {
+      "path": "texture2.png",
+      "bytes": 6152,
+      "sha256": "59e05ed77f1cc005a6b91903613819dd1d673edfa0e4c93a0f25e9ff73ac86f4"
+    }
+  ]
+}

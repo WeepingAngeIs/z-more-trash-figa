@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.blend1
+*.bbmodel.bak
+*.png~
+render_logs/
+
