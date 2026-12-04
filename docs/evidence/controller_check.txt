@@ -1,0 +1,5 @@
+PASS host controller state, blink, actions and visibility
+PASS viewer controller state, blink, actions and visibility
+Scope: Lua state/visibility logic only; Figura APIs and bundled controllers mocked.
+
+Separate syntax check: all six Lua source files parse with system liblua5.4.

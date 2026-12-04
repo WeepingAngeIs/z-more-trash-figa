@@ -1,0 +1,13 @@
+{
+  "source_sha256": "7dd92636d29c03cca30d67606f8fd66bbf60b43f6eaa16a178b3dd96ace9f0e4",
+  "method": "Two offline renders of the actual open_eyes and closed_eyes groups, identical camera and crop; no native Minecraft capture.",
+  "size": [
+    512,
+    512
+  ],
+  "frame_durations_ms": [
+    2400,
+    130
+  ],
+  "sha256": "c437efecb2e93f677617864657e3fffffb41863a0c2b4de6968b19abdff5912c"
+}

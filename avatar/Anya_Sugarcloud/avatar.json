@@ -1,0 +1,14 @@
+{
+  "name": "Anya • Sugarcloud",
+  "description": "A soft pink-and-blue bunny fairy with big gentle eyes. Made from Anya’s supplied base.",
+  "authors": [
+    "Anya",
+    "Nova — Sugarcloud revision",
+    "Sparkie_Kat — original base model, textures and animations",
+    "Squishy API, Manuel_, Jimmy and GS — retained animation libraries"
+  ],
+  "color": "#f5b6d4",
+  "autoScripts": [
+    "scripts/avatar"
+  ]
+}

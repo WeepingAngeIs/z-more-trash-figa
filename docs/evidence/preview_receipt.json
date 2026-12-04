@@ -1,0 +1,44 @@
+{
+  "source_sha256": "7dd92636d29c03cca30d67606f8fd66bbf60b43f6eaa16a178b3dd96ace9f0e4",
+  "type": "offline_static_model_previews",
+  "images": {
+    "front.png": {
+      "width": 1200,
+      "height": 1200,
+      "alpha": true,
+      "sha256": "e1491f09be070bde9c8e19ca49743a39be5e2fcbc1bc1098a903a4752c822f75"
+    },
+    "three_quarter.png": {
+      "width": 1200,
+      "height": 1200,
+      "alpha": true,
+      "sha256": "cf455aa9cc6bd8cf2c38eb2145fab3ea9277a236aba4dc4fd7525b1f439f62ac"
+    },
+    "back.png": {
+      "width": 1200,
+      "height": 1200,
+      "alpha": true,
+      "sha256": "0660bea6fa9eac74b6a053c4338a26c34e5a7ee46228989233b6f0b77cc5eac6"
+    },
+    "face.png": {
+      "width": 1200,
+      "height": 1200,
+      "alpha": true,
+      "sha256": "282d53a67e7bcc43f6447e31a85dfa25f2cb720b6d66031d59f56388b8ab9c3b"
+    }
+  },
+  "native_figura_tested": false,
+  "static_glb": {
+    "meshes": 202,
+    "materials": 2,
+    "embedded_images": 2,
+    "bytes": 298304,
+    "sha256": "4b36f29a25564ad1d81e51ca4e45c822cbb018b255f5e104707e6285b8d0e584",
+    "animation_rig": false
+  },
+  "static_blend": {
+    "bytes": 2082480,
+    "sha256": "026f9d1046c7c93b467b8f712331a5c8e1a4ae62990854ba73e01dc569c95bca",
+    "animation_rig": false
+  }
+}
